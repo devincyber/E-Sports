@@ -1,0 +1,4 @@
+username|email|password|first_name|last_name|age|twitch|discord|steam|coin|role
+richward9|richard@e-sports.wales.com|caca66bda1dd2ca3c756bf2bd5b2356ffaae14f6a789e83598b4604355990cf2|Ricard|Khan|25|richard_tv|richard#1234|playerone_steam|0|gamer
+mahimd9|mahim@e-sports.wales.com|dbe48ba3253f37b1655d89b004449b270c1f7fc7c2a1fa6d37515dbcd8fabb4a|Mahim|Gazi|25|Mahim_tv|Mahim#1234|mahim_steam|0|gamer
+adminrichard|admin@e_sport.wales.com|1248d8af601326bd5019eef22a9310962b524279cf06dd1c7d513f1ca9bb8a6c|Richard|Ward|30|admin_stream|admin#9999|admin_steam|0|admin

@@ -1,0 +1,26 @@
+[2026-04-07 12:56:42] [SUCCESS] [Infrastructure]: Audit system engaged
+[2026-04-07 12:56:47] [SUCCESS] [Infrastructure]: Audit system engaged
+[2026-04-07 12:56:49] [SUCCESS] [Infrastructure]: Audit system engaged
+[2026-04-07 12:57:41] [SUCCESS] [Infrastructure]: Audit system engaged
+[2026-04-14 15:49:02] [SUCCESS] [AuthService]: User richward9 registered successfully
+[2026-04-14 15:49:28] [WARN] [AuthService]: Registration failed: richard@e-sports.wales.com already exists
+[2026-04-14 15:49:29] [WARN] [AuthService]: Registration failed: richard@e-sports.wales.com already exists
+[2026-04-14 15:51:18] [SUCCESS] [AuthService]: User mahimd9 registered successfully
+[2026-04-14 15:56:06] [SUCCESS] [AuthService]: User adminrichard registered successfully
+[2026-04-14 16:03:00] [INFO] [OtpService]: OTP generated for mahim@e-sports.wales.com: 04767
+[2026-04-14 16:10:06] [SUCCESS] [OtpService]: OTP verified for mahim@e-sports.wales.com
+[2026-04-14 16:10:06] [SUCCESS] [AuthService]: MFA Verified for mahim@e-sports.wales.com
+[2026-04-14 16:10:54] [WARNING] [OtpService]: OTP verification failed for mahim@e-sports.wales.com
+[2026-04-14 16:11:56] [INFO] [fetch_all_users]: 3 users loaded successfully
+[2026-04-15 18:19:16] [INFO] [OtpService]: OTP generated for mahim@e-sports.wales.com: 04767
+[2026-04-15 18:20:12] [SUCCESS] [OtpService]: OTP verified for mahim@e-sports.wales.com
+[2026-04-15 18:20:12] [SUCCESS] [AuthService]: MFA Verified for mahim@e-sports.wales.com
+[2026-04-20 10:23:10] [INFO] [OtpService]: OTP generated for mahim@e-sports.wales.com: 04767
+[2026-04-20 10:24:42] [INFO] [OtpService]: OTP generated for mahim@e-sports.wales.com: 04767
+[2026-04-20 10:25:33] [SUCCESS] [OtpService]: OTP verified for mahim@e-sports.wales.com
+[2026-04-20 10:25:33] [SUCCESS] [AuthService]: MFA Verified for mahim@e-sports.wales.com
+[2026-04-20 10:31:07] [INFO] [OtpService]: OTP generated for admin@e_sport.wales.com: 08778
+[2026-04-20 10:32:17] [WARNING] [OtpService]: OTP verification failed for admin@e_sport.wales.com
+[2026-04-20 10:32:48] [SUCCESS] [OtpService]: OTP verified for admin@e_sport.wales.com
+[2026-04-20 10:32:48] [SUCCESS] [AuthService]: MFA Verified for admin@e_sport.wales.com
+[2026-04-20 10:34:12] [INFO] [fetch_all_users]: 3 users loaded successfully
